@@ -1,4 +1,4 @@
-[[source]](https://github.com/dfujim/mudpy/blob/master/mudpy/mdict.py)
+[[source](https://github.com/dfujim/mudpy/blob/master/mudpy/mdict.py)]
 
 Provides common functions for dictionaries of data containers. In particular, new representation, and the ability to use keys as attributes. 
 
