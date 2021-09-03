@@ -1,6 +1,7 @@
 Welcome to the mudpy wiki! This documentation covers the usage and functionality the package and the objects it defines.  
 
 * [Installation and first startup](Installation-and-first-startup)
+* [Developer Notes](Developer-Notes)
 
 ### Objects References
 
