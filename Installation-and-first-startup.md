@@ -1,10 +1,8 @@
 
 ### Dependencies
 
-The following packages/applications are needed prior to [bdata] installation:
+The following packages/applications are needed prior to [mudpy] installation:
 - [Python] 3.6 or higher: a dynamically typed programming language. [[install](https://wiki.python.org/moin/BeginnersGuide/Download)]
-- [Cython] : [C]-language extensions for [Python]. [[install](https://cython.readthedocs.io/en/latest/src/quickstart/install.html)]
-- [NumPy] : array programming library for [Python]. [[install](https://numpy.org/install/)]
 
 ### Install Instructions
 
